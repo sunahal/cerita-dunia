@@ -1,0 +1,221 @@
+{
+ "title": "krakatau-1883",
+ "lang": "id",
+ "voice": {
+  "engine": "file",
+  "dir": "rec",
+  "tempo": 1.06
+ },
+ "lead": 0.3,
+ "gap": 0.1,
+ "scene_gap": 0.15,
+ "end_hold": 2.4,
+ "music_gain": 0.3,
+ "fx_gain": 0.5,
+ "amb_gain": 0.3,
+ "no_whoosh": [
+  "end",
+  "tsunami",
+  "scream"
+ ],
+ "score": [
+  [
+   "0",
+   "tense",
+   0.6
+  ],
+  [
+   "blast",
+   "epic",
+   1.0
+  ],
+  [
+   "reach",
+   "tense",
+   0.8
+  ],
+  [
+   "tsunami",
+   "sad",
+   0.7
+  ],
+  [
+   "wave",
+   "slowmo",
+   0.7
+  ],
+  [
+   "sky",
+   "tears",
+   0.8
+  ],
+  [
+   "end",
+   "promise",
+   0.9
+  ],
+  [
+   "L14e-0.5",
+   "end",
+   1.0
+  ]
+ ],
+ "sfx": [
+  [
+   "0.05",
+   "sub",
+   0.5
+  ],
+  [
+   "L1%45",
+   "hit",
+   0.4
+  ],
+  [
+   "warning+0.2",
+   "sub",
+   0.35
+  ],
+  [
+   "L3%55",
+   "riser",
+   0.4
+  ],
+  [
+   "L4%72",
+   "taiko",
+   0.8
+  ],
+  [
+   "L4%72",
+   "sub",
+   0.8
+  ],
+  [
+   "L5%30",
+   "ding",
+   0.3
+  ],
+  [
+   "L6%30",
+   "ding",
+   0.3
+  ],
+  [
+   "L7",
+   "toll",
+   0.5
+  ],
+  [
+   "L9",
+   "riser",
+   0.3
+  ],
+  [
+   "L11",
+   "sparkle",
+   0.3
+  ],
+  [
+   "L13%10",
+   "ding",
+   0.25
+  ],
+  [
+   "L14%45",
+   "ding",
+   0.3
+  ]
+ ],
+ "amb": [
+  [
+   "0",
+   "reache",
+   "wind",
+   0.45
+  ],
+  [
+   "wave",
+   "scream",
+   "drone",
+   0.45
+  ]
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "say": "Empat ribu delapan ratus kilometer. Sejauh itulah suara ini terdengar.",
+   "cap": "*4.800 km.* Sejauh itu suaranya terdengar."
+  },
+  {
+   "scene": "hook",
+   "say": "Di pulau Rodrigues, orang mengira itu tembakan meriam dari sebuah kapal.",
+   "cap": "Mereka kira itu *tembakan meriam.*"
+  },
+  {
+   "scene": "warning",
+   "say": "Tapi sumbernya bukan kapal. Melainkan gunung di Selat Sunda: Krakatau.",
+   "cap": "Sumbernya: *Krakatau.*"
+  },
+  {
+   "scene": "warning",
+   "say": "Sejak Mei seribu delapan ratus delapan puluh tiga, Krakatau sudah memberi peringatan. Abu naik, langit menggelap.",
+   "cap": "Sejak *Mei 1883,* ia sudah memperingatkan."
+  },
+  {
+   "scene": "blast",
+   "say": "Lalu pada dua puluh tujuh Agustus, pukul sepuluh lewat dua menit, ledakan terbesar datang.",
+   "cap": "27 Agustus, *10.02 pagi*"
+  },
+  {
+   "scene": "reach",
+   "say": "Di Batavia, seratus enam puluh kilometer jauhnya, jendela-jendela bergetar.",
+   "cap": "Batavia, *160 km*"
+  },
+  {
+   "scene": "reach",
+   "say": "Di Perth, Australia, tiga ribu kilometer lebih, orang ikut mendengarnya.",
+   "cap": "Perth, *3.110 km*"
+  },
+  {
+   "scene": "tsunami",
+   "say": "Tsunami menyapu pesisir. Lebih dari tiga puluh enam ribu jiwa hilang.",
+   "cap": "*36.000+* jiwa"
+  },
+  {
+   "scene": "wave",
+   "say": "Dan suaranya terus menjalar, sampai telinga manusia tak sanggup menangkapnya.",
+   "cap": "Telinga berhenti mendengar."
+  },
+  {
+   "scene": "wave",
+   "say": "Namun gelombang tekanannya belum berhenti. Ia mengelilingi bumi, berkali-kali.",
+   "cap": "Mengitari bumi *berkali-kali*"
+  },
+  {
+   "scene": "wave",
+   "say": "Alat pengukur tekanan udara di seluruh dunia mencatatnya, sampai lima hari kemudian.",
+   "cap": "Tercatat hingga *5 hari*"
+  },
+  {
+   "scene": "sky",
+   "say": "Abu yang melayang tinggi menyelimuti langit berbulan-bulan, dan senja pun menyala merah.",
+   "cap": "Senja dunia *memerah*"
+  },
+  {
+   "scene": "scream",
+   "say": "Sebagian peneliti menduga, langit merah dalam lukisan The Scream berasal dari senja itu.",
+   "cap": "Dugaan: langit *The Scream*"
+  },
+  {
+   "scene": "end",
+   "say": "Satu letusan. Satu suara. Dan seluruh dunia ikut mendengar.",
+   "cap": "Satu suara. *Seluruh dunia.*"
+  },
+  {
+   "scene": "end",
+   "say": "Letusan mana yang harus kita ceritakan berikutnya? Tulis di komentar.",
+   "cap": "Berikutnya? *Tulis di komentar.*"
+  }
+ ]
+}

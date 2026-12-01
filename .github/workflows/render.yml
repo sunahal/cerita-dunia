@@ -1,0 +1,105 @@
+name: Render short
+
+# Jalankan manual: tab Actions > "Render short" > Run workflow.
+#   sheet = lembar kontak seluruh video (cek tampilan cepat, ~2-4 menit)
+#   still = beberapa frame penuh di detik yang kamu pilih
+#   full  = MP4 akhir + paket unggah (judul, deskripsi, subtitle .srt, thumbnail, checklist)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "sheet / still / full"
+        type: choice
+        options: [sheet, still, full]
+        default: sheet
+      episode:
+        description: "Nama folder episode"
+        type: string
+        default: krakatau-1883
+      stills_at:
+        description: "Detik untuk mode still (dipisah spasi)"
+        type: string
+        default: "0.5 6 12 21 28 35 44 53 58 66"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      EP: ${{ inputs.episode }}
+      MODE: ${{ inputs.mode }}
+      STILLS_AT: ${{ inputs.stills_at }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg and numpy
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg
+          python3 -m pip install numpy
+
+      - name: Validate inputs
+        run: |
+          [[ "$EP" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "nama episode tidak valid"; exit 1; }
+          [[ "$STILLS_AT" =~ ^[0-9.\ ]+$ ]] || { echo "stills_at hanya boleh angka dan spasi"; exit 1; }
+          test -f "episodes/$EP/short.json" || { echo "episodes/$EP tidak ditemukan"; exit 1; }
+          test -f engine/.cartoon-shorts-engine || { echo "engine/ bukan salinan dari skill"; exit 1; }
+
+      - name: Chrome without sandbox (CI runners restrict user namespaces)
+        run: |
+          CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || true)"
+          test -n "$CHROME_BIN" || { echo "Chrome tidak ditemukan di runner"; exit 1; }
+          printf '#!/bin/sh\nexec "%s" --no-sandbox --disable-gpu "$@"\n' "$CHROME_BIN" > "$RUNNER_TEMP/chrome-ci.sh"
+          chmod +x "$RUNNER_TEMP/chrome-ci.sh"
+          echo "CHROME_PATH=$RUNNER_TEMP/chrome-ci.sh" >> "$GITHUB_ENV"
+          "$CHROME_BIN" --version
+          node --version
+          ffmpeg -version | head -1
+
+      - name: Voice-over (rekaman ElevenLabs di rec/), timeline, music, mix
+        run: python3 engine/audio.py "episodes/$EP"
+
+      - name: Show length
+        run: |
+          python3 - <<PY
+          import json
+          t = json.load(open("episodes/$EP/timeline.json"))
+          print("Panjang video (detik):", round(t["total"], 1))
+          PY
+
+      - name: Contact sheet
+        if: env.MODE == 'sheet'
+        run: node engine/render.mjs "episodes/$EP" sheet 2
+
+      - name: Stills
+        if: env.MODE == 'still'
+        run: node engine/render.mjs "episodes/$EP" still $STILLS_AT
+
+      - name: Full render
+        if: env.MODE == 'full'
+        run: |
+          WORKERS=4 node engine/render.mjs "episodes/$EP" full
+          python3 engine/kit.py "episodes/$EP"
+
+      - name: Upload result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode }}-${{ inputs.mode }}
+          path: |
+            episodes/${{ inputs.episode }}/out/
+            episodes/${{ inputs.episode }}/stills/
+            episodes/${{ inputs.episode }}/post/
+          if-no-files-found: warn
+          retention-days: 14
