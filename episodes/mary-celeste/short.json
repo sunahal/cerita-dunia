@@ -1,0 +1,256 @@
+{
+ "title": "mary-celeste",
+ "lang": "id",
+ "voice": {
+  "engine": "file",
+  "dir": "rec",
+  "tempo": 1.0
+ },
+ "lead": 0.3,
+ "gap": 0.1,
+ "scene_gap": 0.15,
+ "end_hold": 2.6,
+ "music_gain": 0.3,
+ "fx_gain": 0.5,
+ "amb_gain": 0.3,
+ "no_whoosh": [
+  "court",
+  "vanish",
+  "end"
+ ],
+ "score": [
+  [
+   "0",
+   "tense",
+   0.5
+  ],
+  [
+   "voyage",
+   "warm",
+   0.5
+  ],
+  [
+   "found",
+   "tense",
+   0.7
+  ],
+  [
+   "missing",
+   "tense",
+   0.9
+  ],
+  [
+   "court",
+   "slowmo",
+   0.6
+  ],
+  [
+   "theory",
+   "tense",
+   0.8
+  ],
+  [
+   "vanish",
+   "sad",
+   0.8
+  ],
+  [
+   "myth",
+   "slowmo",
+   0.6
+  ],
+  [
+   "end",
+   "promise",
+   0.8
+  ],
+  [
+   "L13e-0.5",
+   "end",
+   1.0
+  ]
+ ],
+ "sfx": [
+  [
+   "0.05",
+   "sub",
+   0.4
+  ],
+  [
+   "L1%35",
+   "hit",
+   0.7
+  ],
+  [
+   "L2%55",
+   "bell",
+   0.3
+  ],
+  [
+   "L3%40",
+   "heartbeat",
+   0.4
+  ],
+  [
+   "L4%10",
+   "riser",
+   0.3
+  ],
+  [
+   "L5%35",
+   "toll",
+   0.4
+  ],
+  [
+   "L6%30",
+   "tick",
+   0.4
+  ],
+  [
+   "L6%55",
+   "tick",
+   0.4
+  ],
+  [
+   "L6%80",
+   "tick",
+   0.4
+  ],
+  [
+   "L7%15",
+   "ding",
+   0.3
+  ],
+  [
+   "L8%55",
+   "tick",
+   0.5
+  ],
+  [
+   "L8%68",
+   "tick",
+   0.5
+  ],
+  [
+   "L8%80",
+   "tick",
+   0.5
+  ],
+  [
+   "L9%10",
+   "sub",
+   0.4
+  ],
+  [
+   "L9%55",
+   "riser",
+   0.3
+  ],
+  [
+   "L10%50",
+   "toll",
+   0.5
+  ],
+  [
+   "L11%48",
+   "hit",
+   0.6
+  ],
+  [
+   "L11%75",
+   "sparkle",
+   0.25
+  ],
+  [
+   "L13%50",
+   "ding",
+   0.3
+  ]
+ ],
+ "amb": [
+  [
+   "voyage",
+   "vanishe",
+   "wind",
+   0.45
+  ],
+  [
+   "end",
+   "ende",
+   "drone",
+   0.4
+  ]
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "say": "Sarapan masih hangat di meja. Itu bagian paling terkenal dari kisah kapal hantu ini.",
+   "cap": "Sarapan *masih hangat?*"
+  },
+  {
+   "scene": "hook",
+   "say": "Masalahnya, detail itu tidak ada dalam laporan resmi.",
+   "cap": "Tidak ada di *laporan resmi*"
+  },
+  {
+   "scene": "voyage",
+   "say": "Tahun seribu delapan ratus tujuh puluh dua, Mary Celeste berlayar dari New York dengan sepuluh orang.",
+   "cap": "*7 November 1872,* New York"
+  },
+  {
+   "scene": "voyage",
+   "say": "Ada kapten, istrinya, putri kecilnya, dan tujuh awak.",
+   "cap": "*10 orang* di kapal"
+  },
+  {
+   "scene": "found",
+   "say": "Awal Desember, kapal lain menemukannya terombang-ambing di Samudra Atlantik.",
+   "cap": "Desember 1872, *Samudra Atlantik*"
+  },
+  {
+   "scene": "found",
+   "say": "Layarnya terpasang, tapi tak ada satu orang pun di atas kapal.",
+   "cap": "*Tak seorang pun* di kapal"
+  },
+  {
+   "scene": "missing",
+   "say": "Sekoci hilang, begitu juga alat navigasi dan dokumen kapal.",
+   "cap": "Sekoci, alat navigasi, dokumen: *hilang*"
+  },
+  {
+   "scene": "missing",
+   "say": "Namun kapalnya masih laik layar, dengan makanan dan air untuk enam bulan.",
+   "cap": "Bekal *6 bulan,* masih utuh"
+  },
+  {
+   "scene": "court",
+   "say": "Pengadilan di Gibraltar menyelidikinya, dan tidak menemukan bukti kejahatan.",
+   "cap": "Gibraltar: *tak ada bukti kejahatan*"
+  },
+  {
+   "scene": "theory",
+   "say": "Salah satu dugaan paling populer: awaknya takut muatan alkohol meledak, lalu pergi dengan sekoci.",
+   "cap": "Dugaan, *tanpa bukti pasti*"
+  },
+  {
+   "scene": "vanish",
+   "say": "Tapi sekoci itu tak pernah ditemukan. Sepuluh orang itu tak pernah terlihat lagi.",
+   "cap": "Tak pernah terlihat *lagi*"
+  },
+  {
+   "scene": "myth",
+   "say": "Sarapan hangat itu muncul belakangan, lewat legenda dan cerita fiksi, seperti karangan Arthur Conan Doyle.",
+   "cap": "Sarapan hangat: *legenda dan fiksi*"
+  },
+  {
+   "scene": "end",
+   "say": "Fakta aslinya sudah cukup misterius.",
+   "cap": "Fakta aslinya *sudah cukup misterius*"
+  },
+  {
+   "scene": "end",
+   "say": "Menurutmu, apa yang terjadi? Tulis di komentar.",
+   "cap": "Menurutmu? *Tulis di komentar.*"
+  }
+ ]
+}

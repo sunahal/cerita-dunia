@@ -15,11 +15,11 @@ on:
       episode:
         description: "Nama folder episode"
         type: string
-        default: krakatau-1883
+        default: mary-celeste
       stills_at:
         description: "Detik untuk mode still (dipisah spasi)"
         type: string
-        default: "0.5 6 12 21 28 35 44 53 58 66"
+        default: "0.5 6 12 21 28 35 44 53 58 62"
 
 permissions:
   contents: read

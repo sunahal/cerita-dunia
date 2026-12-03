@@ -144,11 +144,11 @@ window.buildEpisode = (world, S) => {
       if (t >= E0) {
         const blur = P.blurFilter(g, 9);
         for (let i = 0; i < 14; i++) {                 // the stem of the plume
-          const u = i / 13, y = CY - 90 - u * 1000 * e, x = CX + 28 * Math.sin(i * 1.7 + t * 2), r = (70 + 40 * u) * (.3 + .7 * e);
+          const u = i / 13, y = CY - 90 - u * 560 * e, x = CX + 28 * Math.sin(i * 1.7 + t * 2), r = (70 + 40 * u) * (.3 + .7 * e);
           E('circle', { cx: f(x), cy: f(y), r: f(r), fill: '#2b2531', opacity: op(.92), filter: blur }, g);
           E('circle', { cx: f(x - 10), cy: f(y + 12), r: f(r * .6), fill: EMBER, opacity: op((1 - u) * .45), filter: blur }, g);
         }
-        const yc = CY - 1000 * e - 40;                 // the canopy spreads at the top
+        const yc = CY - 560 * e - 40;                 // the canopy spreads at the top
         for (let j = 0; j < 10; j++) {
           const d = Math.abs(j - 4.5) / 4.5;
           E('circle', { cx: f(CX + (j - 4.5) * 74 * e), cy: f(yc + 90 * d * d), r: f((120 - 30 * d) * (.3 + .7 * e)), fill: '#332b38', opacity: op(.95), filter: blur }, g);
