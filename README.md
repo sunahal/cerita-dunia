@@ -9,6 +9,7 @@ Seluruh gambar dibuat dengan kode, jadi tidak ada gambar stok atau lisensi yang 
 |---|---|---|
 | `episodes/krakatau-1883` | Letusan Krakatau, suara terkeras dalam sejarah tercatat | ~71 detik |
 | `episodes/mary-celeste` | Mary Celeste: mitos sarapan hangat vs fakta kapal hantu | ~64 detik |
+| `episodes/segitiga-bermuda` | Segitiga Bermuda: misteri atau mitos? Kata datanya | ~63 detik |
 
 ## Cara render (GitHub Actions)
 

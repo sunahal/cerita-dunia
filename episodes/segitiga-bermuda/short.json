@@ -1,0 +1,223 @@
+{
+ "title": "segitiga-bermuda",
+ "lang": "id",
+ "voice": {
+  "engine": "file",
+  "dir": "rec",
+  "tempo": 1.0
+ },
+ "lead": 0.3,
+ "gap": 0.1,
+ "scene_gap": 0.15,
+ "end_hold": 2.6,
+ "music_gain": 0.3,
+ "fx_gain": 0.5,
+ "amb_gain": 0.3,
+ "no_whoosh": [
+  "insure",
+  "analogy",
+  "verdict",
+  "end"
+ ],
+ "score": [
+  [
+   "0",
+   "tense",
+   0.5
+  ],
+  [
+   "flight",
+   "tense",
+   0.8
+  ],
+  [
+   "insure",
+   "slowmo",
+   0.6
+  ],
+  [
+   "nature",
+   "tense",
+   0.7
+  ],
+  [
+   "kusche",
+   "rise",
+   0.7
+  ],
+  [
+   "verdict",
+   "promise",
+   0.8
+  ],
+  [
+   "end",
+   "promise",
+   0.9
+  ],
+  [
+   "L11e-0.5",
+   "end",
+   1.0
+  ]
+ ],
+ "sfx": [
+  [
+   "0.05",
+   "sub",
+   0.4
+  ],
+  [
+   "L1%30",
+   "riser",
+   0.3
+  ],
+  [
+   "L2%30",
+   "tick",
+   0.4
+  ],
+  [
+   "L3%10",
+   "riser",
+   0.3
+  ],
+  [
+   "L4%45",
+   "heartbeat",
+   0.4
+  ],
+  [
+   "L4%85",
+   "hit",
+   0.5
+  ],
+  [
+   "L5%40",
+   "ding",
+   0.3
+  ],
+  [
+   "L6%45",
+   "hit",
+   0.5
+  ],
+  [
+   "L7%25",
+   "sub",
+   0.4
+  ],
+  [
+   "L7%45",
+   "impact",
+   0.4
+  ],
+  [
+   "L8%25",
+   "tick",
+   0.4
+  ],
+  [
+   "L8%55",
+   "tick",
+   0.4
+  ],
+  [
+   "L9%35",
+   "hit",
+   0.4
+  ],
+  [
+   "L10%30",
+   "toll",
+   0.4
+  ],
+  [
+   "L11%45",
+   "ding",
+   0.3
+  ]
+ ],
+ "amb": [
+  [
+   "0",
+   "flighte",
+   "wind",
+   0.4
+  ],
+  [
+   "nature",
+   "naturee",
+   "wind",
+   0.5
+  ],
+  [
+   "end",
+   "ende",
+   "drone",
+   0.35
+  ]
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "say": "Di Samudra Atlantik, ada segitiga laut yang konon menelan kapal dan pesawat tanpa jejak.",
+   "cap": "Segitiga laut yang *menelan kapal?*"
+  },
+  {
+   "scene": "hook",
+   "say": "Namanya Segitiga Bermuda. Misteri, atau mitos?",
+   "cap": "Misteri, atau *mitos?*"
+  },
+  {
+   "scene": "name",
+   "say": "Namanya baru ada tahun seribu sembilan ratus enam puluh empat, dari artikel sebuah majalah.",
+   "cap": "Nama itu baru lahir tahun *1964*"
+  },
+  {
+   "scene": "flight",
+   "say": "Kisah terkenalnya: lima pesawat Angkatan Laut yang hilang pada Desember seribu sembilan ratus empat puluh lima.",
+   "cap": "Flight 19, *Desember 1945*"
+  },
+  {
+   "scene": "flight",
+   "say": "Tapi pemimpinnya tersesat, kompasnya diduga rusak, dan mereka terbang sampai bahan bakar habis.",
+   "cap": "Tersesat, *bahan bakar habis*"
+  },
+  {
+   "scene": "insure",
+   "say": "Soal jumlahnya, perusahaan asuransi Lloyd's of London tidak menemukan lonjakan kapal tenggelam di sana.",
+   "cap": "Lloyd's: *tak ada lonjakan*"
+  },
+  {
+   "scene": "insure",
+   "say": "Tarif asuransi untuk melewatinya pun tidak lebih mahal.",
+   "cap": "Tarif asuransi: *tidak lebih mahal*"
+  },
+  {
+   "scene": "nature",
+   "say": "Penjaga Pantai Amerika menyebut penyebabnya fisik: badai mendadak, arus kuat, dan terumbu dangkal.",
+   "cap": "Badai, arus kuat, *terumbu dangkal*"
+  },
+  {
+   "scene": "kusche",
+   "say": "Peneliti Larry Kusche memeriksa kasusnya satu per satu. Banyak yang dilebih-lebihkan, atau terjadi di luar segitiga.",
+   "cap": "Banyak kasus *dilebih-lebihkan*"
+  },
+  {
+   "scene": "analogy",
+   "say": "Mencari satu penyebab untuk semuanya sama anehnya dengan mencari satu penyebab semua kecelakaan mobil.",
+   "cap": "Satu penyebab untuk *semuanya?*"
+  },
+  {
+   "scene": "verdict",
+   "say": "Jadi menurut data, ini lebih mirip mitos daripada misteri.",
+   "cap": "Lebih *mitos* daripada misteri"
+  },
+  {
+   "scene": "end",
+   "say": "Menurutmu, mitos atau misteri? Tulis di komentar.",
+   "cap": "Menurutmu? *Tulis di komentar.*"
+  }
+ ]
+}

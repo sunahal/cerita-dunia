@@ -15,7 +15,7 @@ on:
       episode:
         description: "Nama folder episode"
         type: string
-        default: mary-celeste
+        default: segitiga-bermuda
       stills_at:
         description: "Detik untuk mode still (dipisah spasi)"
         type: string
